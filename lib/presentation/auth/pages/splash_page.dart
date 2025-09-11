@@ -33,7 +33,7 @@ class _SplashPageState extends State<SplashPage> {
                   child: Assets.images.logoWhite.image(),
                 ),
                 const Spacer(),
-                Assets.images.logoCodeWithBahri.image(height: 70),
+                Assets.images.logoDeveloper.image(height: 70),
                 const SpaceHeight(20.0),
               ],
             );
@@ -59,7 +59,7 @@ class _SplashPageState extends State<SplashPage> {
                 child: Assets.images.logoWhite.image(),
               ),
               const Spacer(),
-              Assets.images.logoCodeWithBahri.image(height: 70),
+              Assets.images.logoDeveloper.image(height: 70),
               const SpaceHeight(20.0),
             ],
           );

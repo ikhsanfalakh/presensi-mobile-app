@@ -76,9 +76,9 @@ class $AssetsImagesGen {
   /// File path: assets/images/logo.png
   AssetGenImage get logo => const AssetGenImage('assets/images/logo.png');
 
-  /// File path: assets/images/logo_code_with_bahri.png
-  AssetGenImage get logoCodeWithBahri =>
-      const AssetGenImage('assets/images/logo_code_with_bahri.png');
+  /// File path: assets/images/logo_developer.png
+  AssetGenImage get logoDeveloper =>
+      const AssetGenImage('assets/images/logo_developer.png');
 
   /// File path: assets/images/logo_white.png
   AssetGenImage get logoWhite =>
@@ -97,7 +97,7 @@ class $AssetsImagesGen {
         failed,
         imgMyLocation,
         logo,
-        logoCodeWithBahri,
+        logoDeveloper,
         logoWhite,
         seeLocation,
         success
